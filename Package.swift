@@ -10,8 +10,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "ImpreziaSDK",
-            url: "https://github.com/adimpress/imprezia_sdk_ios/releases/download/v0.5.31/ImpreziaSDK.xcframework.zip",
-            checksum: "e984327e15f2c2d42e816776a55902aa2f4633e4481503e3a2fa5890940523ca"
+            url: "https://github.com/adimpress/imprezia_sdk_ios/releases/download/v0.5.32/ImpreziaSDK.xcframework.zip",
+            checksum: "1f87accd474d05f77894e419dcb9bfeb45eab33888d36b42c280b66643b3099c"
         )
     ]
 )
